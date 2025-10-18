@@ -1,0 +1,54 @@
+{
+    "name": "project-color-bar",
+    "displayName": "Project Color Bar",
+    "description": "Adds a colored status bar based on the current project directory",
+    "version": "1.0.0",
+    "publisher": "your-name",
+    "engines": {
+        "vscode": "^1.74.0"
+    },
+    "categories": ["Other"],
+    "activationEvents": [
+        "onStartupFinished"
+    ],
+    "main": "./extension.js",
+    "contributes": {
+        "commands": [
+            {
+                "command": "projectColorBar.refresh",
+                "title": "Project Color Bar: Refresh Colors"
+            },
+            {
+                "command": "projectColorBar.reset",
+                "title": "Project Color Bar: Reset Colors"
+            }
+        ],
+        "configuration": {
+            "title": "Project Color Bar",
+            "properties": {
+                "projectColorBar.colorizeStatusBar": {
+                    "type": "boolean",
+                    "default": true,
+                    "description": "Colorize the entire status bar"
+                },
+                "projectColorBar.colorizeActivityBar": {
+                    "type": "boolean",
+                    "default": true,
+                    "description": "Also colorize the activity bar"
+                },
+                "projectColorBar.colorizeTitleBar": {
+                    "type": "boolean",
+                    "default": true,
+                    "description": "Also colorize the title bar"
+                }
+            }
+        }
+    },
+    "scripts": {
+        "test": "node ./test/runTest.js"
+    },
+    "devDependencies": {
+        "@types/vscode": "^1.74.0",
+        "@types/node": "16.x"
+    }
+}

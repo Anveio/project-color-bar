@@ -1,0 +1,39 @@
+# Node modules
+node_modules/
+
+# Build outputs
+*.vsix
+out/
+dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE files
+.vscode-test/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Video files - NEVER upload these
+*.webm
+*.mp4
+*.avi
+*.mov
+*.wmv
+*.flv
+*.mkv
+*.m4v
+*.3gp
+
+# Other media files to be safe
+*.wav
+*.mp3
+*.ogg
+*.flac
+
+# Temporary files
+*.tmp
+*.temp
